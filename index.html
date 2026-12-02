@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RPMT-STORE &mdash; Modern Everyday Essentials</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#1e3a8a',
+              950: '#0f172a'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="home" class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative bg-white border-b border-slate-200 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-xs font-semibold tracking-wide uppercase">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>New Season Collection</span>
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.08]">
+              Modern Essentials. <span class="text-blue-600">Tailored in Blue.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              Discover clean silhouettes crafted from breathable organic cotton, fine Australian merino wool, and structured selvedge denim for effortless daily wear.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="products.html" class="inline-flex items-center gap-2.5 px-6 py-3.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm rounded-xl shadow-sm shadow-blue-600/20 transition">
+                <span>Shop Collection</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="products.html?category=Outerwear" class="inline-flex items-center gap-2 px-6 py-3.5 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm rounded-xl border border-slate-200 hover:border-blue-300 transition">
+                <span>Explore Outerwear</span>
+              </a>
+            </div>
+
+            <div class="pt-4 flex items-center gap-8 border-t border-slate-100">
+              <div>
+                <p class="font-display font-bold text-2xl text-slate-900">100%</p>
+                <p class="text-xs text-slate-500">Organic &amp; Natural Fibers</p>
+              </div>
+              <div class="w-px h-9 bg-slate-200"></div>
+              <div>
+                <p class="font-display font-bold text-2xl text-slate-900">4.9 / 5</p>
+                <p class="text-xs text-slate-500">Verified Customer Rating</p>
+              </div>
+              <div class="w-px h-9 bg-slate-200"></div>
+              <div>
+                <p class="font-display font-bold text-2xl text-slate-900">30 Days</p>
+                <p class="text-xs text-slate-500">Hassle-Free Returns</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden bg-slate-100 border border-slate-200 shadow-xl shadow-slate-900/5 aspect-[16/11] lg:aspect-[5/4]">
+              <img src="assets/images/hero-collection.jpg" alt="Model wearing Cobalt Navy Overshirt over crisp white tee" class="w-full h-full object-cover object-center" />
+              <div class="absolute bottom-4 left-4 right-4 sm:right-auto sm:max-w-xs bg-white/95 backdrop-blur border border-slate-200/80 rounded-2xl p-4 shadow-lg">
+                <div class="flex items-center justify-between gap-4">
+                  <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-wider text-blue-600">Lookbook Highlight</p>
+                    <p class="font-display font-semibold text-sm text-slate-900 mt-0.5">Atelier Cobalt Overshirt</p>
+                    <p class="text-xs text-slate-500 mt-0.5">$112.00 &middot; Brushed Twill</p>
+                  </div>
+                  <a href="product-detail.html?id=8" aria-label="View Atelier Cobalt Overshirt" class="w-9 h-9 rounded-xl bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shrink-0 transition">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="bg-slate-50 border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="flex items-start gap-3.5 p-4 bg-white rounded-2xl border border-slate-200/80">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-sm text-slate-900">Express Delivery</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Free tracked shipping over $120</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5 p-4 bg-white rounded-2xl border border-slate-200/80">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-sm text-slate-900">Ethical Fabrics</h3>
+              <p class="text-xs text-slate-500 mt-0.5">GOTS organic cotton &amp; fine wool</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5 p-4 bg-white rounded-2xl border border-slate-200/80">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-sm text-slate-900">30-Day Exchanges</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Simple size swaps and full refunds</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5 p-4 bg-white rounded-2xl border border-slate-200/80">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-sm text-slate-900">Quality Guarantee</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Pre-shrunk and built to last</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Curated Wardrobe</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Shop by Category</h2>
+        </div>
+        <a href="products.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-700 transition">
+          <span>View all categories</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <a href="products.html?category=Shirts" class="group relative rounded-2xl overflow-hidden bg-white border border-slate-200 hover:border-blue-300 transition">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="assets/images/product-oxford-shirt.jpg" alt="Shirts category" class="product-card-image w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <h3 class="font-display font-semibold text-slate-900 group-hover:text-blue-600 transition">Shirts</h3>
+              <p class="text-xs text-slate-500">Oxford &amp; Linen</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-blue-600 group-hover:text-white text-slate-600 flex items-center justify-center transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="products.html?category=Outerwear" class="group relative rounded-2xl overflow-hidden bg-white border border-slate-200 hover:border-blue-300 transition">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="assets/images/product-denim-jacket.jpg" alt="Outerwear category" class="product-card-image w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <h3 class="font-display font-semibold text-slate-900 group-hover:text-blue-600 transition">Outerwear</h3>
+              <p class="text-xs text-slate-500">Denim &amp; Overshirts</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-blue-600 group-hover:text-white text-slate-600 flex items-center justify-center transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="products.html?category=Knitwear" class="group relative rounded-2xl overflow-hidden bg-white border border-slate-200 hover:border-blue-300 transition">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="assets/images/product-knit-sweater.jpg" alt="Knitwear category" class="product-card-image w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <h3 class="font-display font-semibold text-slate-900 group-hover:text-blue-600 transition">Knitwear</h3>
+              <p class="text-xs text-slate-500">Merino &amp; Hoodies</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-blue-600 group-hover:text-white text-slate-600 flex items-center justify-center transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="products.html?category=Trousers" class="group relative rounded-2xl overflow-hidden bg-white border border-slate-200 hover:border-blue-300 transition">
+          <div class="aspect-square bg-slate-100 overflow-hidden">
+            <img src="assets/images/product-chinos.jpg" alt="Trousers category" class="product-card-image w-full h-full object-cover" />
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <h3 class="font-display font-semibold text-slate-900 group-hover:text-blue-600 transition">Trousers</h3>
+              <p class="text-xs text-slate-500">Tailored Chinos</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-slate-100 group-hover:bg-blue-600 group-hover:text-white text-slate-600 flex items-center justify-center transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="bg-white border-y border-slate-200 py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Most Wanted</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Featured Collection</h2>
+          </div>
+          <a href="products.html" class="inline-flex items-center gap-2 px-4 py-2.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-sm font-semibold rounded-xl transition">
+            <span>Browse All 8 Styles</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div id="featured-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Blue Brand Editorial Banner -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="rounded-3xl bg-gradient-to-br from-blue-700 via-blue-600 to-slate-900 text-white overflow-hidden shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 space-y-5">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-blue-50 text-xs font-semibold uppercase tracking-wider">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Designed for Longevity</span>
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+              Fewer pieces, better fabrics, timeless cobalt tones.
+            </h2>
+            <p class="text-blue-100 text-sm sm:text-base leading-relaxed max-w-xl">
+              Every RPMT-STORE garment is cut to layer seamlessly across seasons. From heavyweight 460 GSM hoodies to breathable European flax linen, we obsess over stitch density and fit.
+            </p>
+            <div class="pt-2 flex flex-wrap gap-3">
+              <a href="products.html" class="px-6 py-3 bg-white text-blue-700 hover:bg-blue-50 font-semibold text-sm rounded-xl transition">
+                Shop the Edit
+              </a>
+              <a href="contact.html" class="px-6 py-3 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm rounded-xl border border-white/20 transition">
+                Visit Our Studio
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 h-64 sm:h-80 lg:h-full bg-slate-900/30">
+            <img src="assets/images/product-tee.jpg" alt="Heavyweight Organic Cotton Tee" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 text-center max-w-4xl mx-auto shadow-xs">
+        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto mb-4">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900">Get 10% Off Your First Order</h2>
+        <p class="text-sm text-slate-500 mt-2 max-w-md mx-auto">
+          Join the RPMT-STORE list for early access to limited blue-dyed releases and seasonal lookbooks.
+        </p>
+        <form id="home-newsletter-form" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+          <input type="email" required placeholder="Enter your email address" class="flex-1 px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600" />
+          <button type="submit" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm rounded-xl transition shrink-0">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
